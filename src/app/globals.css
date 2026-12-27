@@ -1,0 +1,14 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:9rem}
+body{@apply bg-bg text-slate-100 font-body antialiased}
+h1,h2,h3{@apply font-display font-semibold tracking-tight text-balance}
+h2{@apply text-3xl md:text-4xl mb-6}
+p{line-height:1.65}
+section{@apply mx-auto max-w-6xl px-5 py-16}
+:focus-visible{outline:2px solid #4ade80;outline-offset:3px}
+@layer components{
+ .btn{@apply inline-block rounded-full bg-em px-5 py-2.5 font-display font-semibold text-bg hover:bg-mint disabled:opacity-50}
+ .card{@apply rounded-2xl border border-line bg-panel p-5}
+ .field{@apply mt-1 w-full rounded-lg border border-line bg-bg p-3 font-display}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
